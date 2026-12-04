@@ -24,7 +24,7 @@ For the domain controller I used Samba, open-source software that runs on Linux 
 
 ## What I did
 
-- Created users, security groups, and OUs (organizational units), including a Bash script that adds users in bulk from a CSV file
+- Created users, security groups, and OUs (organizational units), including a [Bash script](scripts/create-users.sh) that adds users in bulk from a CSV file
 - Worked password resets, account lockouts, new hires, department transfers, and offboarding
 - Set up department folders that only that department's security group can open
 - Made three Group Policies: a mapped S: drive for all staff, a Control Panel block for non-admin staff, and a logon banner on the workstation
