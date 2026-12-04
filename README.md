@@ -44,4 +44,4 @@ For the domain controller I used Samba, open-source software that runs on Linux 
 
 ## Things that broke
 
-The problems I ran into and fixed are written up in troubleshooting.md, with the exact error, what I checked, and the fix.
+The problems I ran into and fixed are written up in [troubleshooting.md](docs/troubleshooting.md), with the exact error, what I checked, and the fix.
